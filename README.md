@@ -8,8 +8,7 @@ App to-do in stile liquid glass con widget interattivo (Kotlin, Jetpack Compose,
    (da PC: trascina i file nella pagina "uploading an existing file").
 3. Vai nella scheda **Actions** → "Build APK" parte da sola (circa 5-8 minuti).
    Se non parte: Actions → Build APK → Run workflow.
-4. A build finita, apri **Releases** (colonna destra del repo) e scarica `app-debug.apk`
-   direttamente dal telefono, oppure scaricalo da Actions → Artifacts.
+4. A build finita, apri Actions → Build APK → ultima esecuzione → **Artifacts** e scarica `liquidtodo-debug-apk` (contiene `app-debug.apk`).
 5. Installa l'APK (consenti "installa app sconosciute" per il browser).
 
 Se la build fallisce, copia l'errore dal log (step "Build debug APK") e mandamelo.
