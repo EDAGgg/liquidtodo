@@ -137,8 +137,6 @@ fun App() {
     }
 }
 
-private fun Modifier.clip(CircleShape): Modifier = this.then(Modifier.graphicsLayer { clip = true; shape = CircleShape })
-
 @Composable
 fun BottomBar(tab: Int, onTab: (Int) -> Unit) {
     val items = listOf("✅" to "Oggi", "🗂️" to "Sezioni", "📊" to "Statistiche")
