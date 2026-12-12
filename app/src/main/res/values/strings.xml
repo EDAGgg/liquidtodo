@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Liquid Todo</string>
+    <string name="widget_desc">Le tue attività, in vetro liquido. Spunta direttamente dal widget.</string>
+</resources>
